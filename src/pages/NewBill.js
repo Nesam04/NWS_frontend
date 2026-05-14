@@ -202,7 +202,7 @@ function NewBill() {
             };
 
             const res = await axios.post(
-                "https://nws-backend.onrender.com",
+                "https://nws-backend.onrender.com/api/bills",
                 payload
             );
 
