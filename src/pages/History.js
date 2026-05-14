@@ -14,7 +14,7 @@ function HistoryPage() {
         try {
 
             const response = await axios.get(
-                "http://localhost:8080/api/bills"
+                "https://nws-backend.onrender.com"
             );
 
             setBills(response.data);
