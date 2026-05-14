@@ -1,0 +1,129 @@
+.home-page {
+    min-height: 100vh;
+    background: url("https://images.unsplash.com/photo-1607860108855-64acf2078ed9?q=80&w=1400&auto=format&fit=crop")
+    center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.home-overlay {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-card {
+    width: 100%;
+    max-width: 560px;
+    background: rgba(10, 10, 10, 0.92);
+    border: 1px solid #2c2c2c;
+    border-radius: 18px;
+    padding: 28px;
+    text-align: center;
+}
+
+.home-card h1 {
+    color: #39a9ff;
+    font-size: 46px;
+    margin-bottom: 14px;
+    line-height: 1.1;
+}
+
+.home-card p {
+    color: #ccc;
+    margin-bottom: 28px;
+    font-size: 17px;
+}
+
+.home-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.info-box {
+    background: #1b1b1b;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid #333;
+}
+
+.info-box h3 {
+    color: #39a9ff;
+    margin-bottom: 8px;
+    font-size: 22px;
+}
+
+.info-box p {
+    margin: 0;
+    font-size: 16px;
+    color: white;
+}
+
+.home-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.home-buttons button {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #2b7cd3;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.home-buttons button:hover {
+    background: #1d68b8;
+}
+
+@media (max-width: 768px) {
+
+    .home-page {
+        padding: 15px 10px;
+        align-items: center;
+    }
+
+    .home-card {
+        padding: 22px 16px;
+        max-width: 95%;
+    }
+
+    .home-card h1 {
+        font-size: 34px;
+    }
+
+    .home-card p {
+        font-size: 15px;
+    }
+
+    .home-info {
+        grid-template-columns: 1fr;
+    }
+
+    .info-box {
+        padding: 15px;
+    }
+
+    .info-box h3 {
+        font-size: 19px;
+    }
+
+    .info-box p {
+        font-size: 15px;
+    }
+
+    .home-buttons button {
+        padding: 13px;
+        font-size: 15px;
+    }
+}

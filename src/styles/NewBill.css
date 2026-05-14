@@ -1,0 +1,200 @@
+.newbill-page {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+
+.bill-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #050505, #101010);
+    padding: 30px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.bill-card {
+    width: 100%;
+    max-width: 1100px;
+    background: #171717;
+    border: 1px solid #2f2f2f;
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.45);
+}
+
+.bill-card h2 {
+    text-align: center;
+    color: #39a9ff;
+    font-size: 34px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.form-grid input,
+.form-grid select {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #333;
+    background: #222;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+.form-grid input:focus,
+.form-grid select:focus {
+    border-color: #39a9ff;
+    box-shadow: 0 0 10px rgba(57,169,255,0.25);
+}
+
+.form-grid input::placeholder {
+    color: #999;
+}
+
+.bill-card h3 {
+    margin-bottom: 18px;
+    font-size: 22px;
+    color: white;
+}
+
+.choose-text {
+    color: #aaa;
+    font-size: 16px;
+}
+
+.services-list {
+    margin-top: 10px;
+}
+
+.service-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 18px;
+    border-bottom: 1px solid #333;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.service-row:hover {
+    background: #202020;
+}
+
+.service-row.active {
+    background: #10253a;
+    border: 1px solid #39a9ff;
+}
+
+.left-service {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.left-service input {
+    width: 18px;
+    height: 18px;
+}
+
+.left-service span {
+    font-size: 17px;
+    color: white;
+}
+
+.service-row strong {
+    color: #65d36e;
+    font-size: 18px;
+}
+
+.bottom-row {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #333;
+    padding-top: 22px;
+}
+
+.bottom-row p {
+    margin: 0;
+    color: #bbb;
+    font-size: 16px;
+}
+
+.bottom-row h1 {
+    margin: 6px 0 0;
+    color: #65d36e;
+    font-size: 34px;
+}
+
+.bottom-row button {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 10px;
+    background: #1976d2;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.bottom-row button:hover {
+    background: #0d47a1;
+    transform: scale(1.03);
+}
+
+@media (max-width: 992px) {
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bottom-row {
+        flex-direction: column;
+        gap: 22px;
+        align-items: stretch;
+    }
+
+    .bottom-row button {
+        width: 100%;
+    }
+
+    .bottom-row h1 {
+        text-align: center;
+        font-size: 30px;
+    }
+
+    .bottom-row p {
+        text-align: center;
+    }
+
+    .bill-card h2 {
+        font-size: 30px;
+    }
+
+    .left-service span {
+        font-size: 16px;
+    }
+
+    .service-row strong {
+        font-size: 17px;
+    }
+
+    .bill-card {
+        padding: 20px;
+    }
+}

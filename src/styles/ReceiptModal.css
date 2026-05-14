@@ -1,0 +1,136 @@
+/* File: src/styles/ReceiptModal.css */
+
+.receipt-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.75);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    z-index: 9999;
+    overflow-y: auto;
+    padding: 100px 20px 40px;
+}
+
+.receipt-card {
+    width: 520px;
+    background: #fff;
+    border-radius: 10px;
+    padding: 24px;
+    color: #000;
+    box-shadow: 0 0 25px rgba(0,0,0,0.45);
+    margin-bottom: 40px;
+}
+
+.receipt-card * {
+    box-sizing: border-box;
+}
+
+.receipt-header {
+    text-align: center;
+    border-bottom: 2px solid #000;
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+}
+
+.receipt-header h1 {
+    margin: 0;
+    font-size: 34px;
+    font-weight: bold;
+    color: #000;
+    letter-spacing: 1px;
+}
+
+.receipt-header h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+}
+
+.receipt-header p {
+    margin-top: 14px;
+    line-height: 1.7;
+    font-size: 15px;
+    color: #222;
+}
+
+.phone-row {
+    margin-top: 14px;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+}
+
+.bill-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    font-size: 18px;
+    color: #000;
+}
+
+.receipt-body {
+    margin-top: 10px;
+}
+
+.receipt-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #ccc;
+}
+
+.receipt-row span {
+    font-size: 18px;
+    font-weight: bold;
+    color: #111;
+}
+
+.receipt-row p {
+    margin: 0;
+    font-size: 18px;
+    color: #222;
+    font-weight: 600;
+}
+
+.total-row {
+    border-top: 2px solid #000;
+    margin-top: 10px;
+    padding-top: 16px;
+}
+
+.total-row span,
+.total-row p {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.receipt-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.receipt-buttons button {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    background: #000;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.receipt-buttons button:hover {
+    background: #222;
+}
+

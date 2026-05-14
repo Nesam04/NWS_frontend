@@ -1,0 +1,54 @@
+.history-page {
+    min-height: 100vh;
+    background: #111;
+    padding: 30px;
+    color: white;
+}
+
+.history-page h1 {
+    margin-bottom: 25px;
+    color: #39a9ff;
+    font-size: 38px;
+}
+
+.history-page table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1a1a1a;
+}
+
+.history-page th {
+    background: #222;
+    color: #39a9ff;
+    padding: 14px;
+    border: 1px solid #333;
+}
+
+.history-page td {
+    padding: 14px;
+    border: 1px solid #333;
+}
+
+.history-page tr:hover {
+    background: #202020;
+}
+
+@media (max-width: 768px) {
+
+    .history-page {
+        padding: 20px;
+    }
+
+    .history-page h1 {
+        font-size: 28px;
+    }
+
+    .history-page table {
+        font-size: 13px;
+    }
+
+    .history-page th,
+    .history-page td {
+        padding: 10px 6px;
+    }
+}
