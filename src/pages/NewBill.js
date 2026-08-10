@@ -365,7 +365,10 @@ function NewBill() {
                         <h1>₹{total}</h1>
                     </div>
 
-                    <button onClick={createBill}>
+                    <button
+                        onClick={createBill}
+                        disabled={loading}
+                    >
                         {loading ? "Creating..." : "Create Bill"}
                     </button>
 
